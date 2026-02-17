@@ -1,0 +1,31 @@
+.home-bg {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Full background image */
+.home-bg::before {
+  content: "";
+  position: fixed; /* important: makes it fill entire screen */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("../assets/meditation-bg.jpg");
+  background-size: cover;        /* FULL IMAGE COVER */
+  background-position: center;   /* Center properly */
+  background-repeat: no-repeat;
+
+  opacity: 0.85;                 /* soft translucency */
+  z-index: -1;
+}
+
+/* Homepage content stays on top */
+.home-content {
+  position: relative;
+  z-index: 5;
+  padding-bottom: 50px;
+}
